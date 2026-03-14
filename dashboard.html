@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de usuarios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Dashboard de usuarios</h1>
+  <div id="estado"></div>
+</header>
+
+<main>
+
+<section id="controles">
+  <input type="search" id="busqueda" placeholder="Buscar usuario...">
+  <div class="botones">
+    <button id="btnCargar">Cargar usuarios</button>
+    <button id="btnLimpiar">Limpiar</button>
+  </div>
+</section>
+
+<div id="spinner" hidden>
+  <span class="icono-spinner">⏳</span>
+</div>
+
+<section id="contenedor-usuarios"></section>
+
+</main>
+
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>

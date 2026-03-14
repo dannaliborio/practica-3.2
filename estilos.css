@@ -1,0 +1,156 @@
+/* Importar fuente de Google */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Reinicio global */
+body {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+  overflow-y: scroll;
+}
+
+/* Encabezado centrado */
+header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Controles */
+#controles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+#controles input {
+  width: 260px;
+  padding: 6px 8px;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-family: 'Poppins', sans-serif;
+}
+
+#controles .botones {
+  display: flex;
+  gap: 10px;
+}
+
+/* BOTONES */
+#controles button {
+  padding: 3px 10px;
+  font-size: .75rem;
+
+  border-radius: 5px;
+  border: none;
+
+  background-color: rgb(80, 196, 241);
+  color: #fff;
+
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+#controles button:hover {
+  background-color: rgb(60, 180, 230);
+}
+
+/* Spinner y contenedor */
+#spinner,
+#contenedor-usuarios {
+  text-align: center;
+}
+
+/* animación spinner */
+.icono-spinner {
+  display: inline-block;
+  animation: girar 1s linear infinite;
+  margin-right: 4px;
+}
+
+@keyframes girar {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* contenedor de tarjetas */
+#contenedor-usuarios {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* tarjetas */
+.tarjeta-usuario {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+  padding: 16px;
+  margin: 12px;
+
+  width: 260px;
+  min-height: 170px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform .2s;
+}
+
+.tarjeta-usuario:hover {
+  transform: translateY(-3px);
+}
+
+/* nombre */
+.tarjeta-usuario h3 {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+/* datos usuario */
+.tarjeta-usuario p {
+  margin: 4px 0;
+  font-size: .9rem;
+  color: #555;
+  text-align: left;
+}
+
+/* botón ver publicaciones */
+.tarjeta-usuario .btn-posts {
+  margin-top: 10px;
+  align-self: center;
+
+  padding: 3px 10px;
+  font-size: .75rem;
+
+  border-radius: 5px;
+  border: none;
+
+  background-color: rgb(80, 196, 241);
+  color: #fff;
+
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+.tarjeta-usuario .btn-posts:hover {
+  background-color: rgb(60, 180, 230);
+}
+
+/* contenedor de posts */
+.posts-container {
+  margin-top: 10px;
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.posts-container p {
+  margin: 4px 0;
+}
